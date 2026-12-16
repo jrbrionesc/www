@@ -12,14 +12,19 @@ $array = [
 ];
 
 $sueldo = 0;
+$mayores = 0;
+
+echo "Sueldos mayores de 1000 €:<br>";
 
 foreach ($array as $emp) {
     if ($emp["sueldo"] > 1000) {
         echo $emp["nombre"] . "<br>";
+        $mayores++;
     }
 $sueldo = $sueldo + $emp["sueldo"];
 }
 
-echo "La suma de los sueldos es $sueldo";
+echo "La suma de los sueldos es $sueldo €.<br>";
+echo "Hay $mayores personas con un sueldo mayor de 1000 €.";
 
 ?>

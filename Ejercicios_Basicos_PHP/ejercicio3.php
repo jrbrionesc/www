@@ -20,7 +20,7 @@ if ($opcion == 1) {
 elseif ($opcion == 2) {
     echo "¡Ave César, los que van a morir te saludan!";
 }
-elseif ($opcion == 3) {
+elseif ($opcion == 0) {
     echo "Sayonara, baby";
 }
 else

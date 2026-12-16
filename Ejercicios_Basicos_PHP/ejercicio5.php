@@ -8,12 +8,15 @@ Ejemplo: ($numTabla = 3)
 
 $numTabla = 5;
 
+echo "<table border = 2>";
+
 for ($num = 1; $num <= 10; $num++) {
-$resultado = $num * $numTabla;
-    echo "<table border = 2>
-            <tr>
-                <td>$num x $numTabla = $resultado</td>
-            </tr></table>";
+    $resultado = $num * $numTabla;
+    echo "<tr>
+            <td style='text-align:center'>$num x $numTabla = $resultado</td>
+          </tr>";
 }
+
+echo "</table>";
 
 ?>
